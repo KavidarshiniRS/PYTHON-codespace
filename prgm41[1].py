@@ -1,5 +1,4 @@
 #Write a program to find the largest number in a list.
-#find average of numbers in a list
 
 lst=eval(input("Enter a list of integers:"))
 large=small=lst[0]
