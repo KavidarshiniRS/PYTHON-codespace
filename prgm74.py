@@ -1,0 +1,1 @@
+#74.	Write a program to check if a number is prime using a function.
