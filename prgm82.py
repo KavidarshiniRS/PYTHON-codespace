@@ -1,0 +1,17 @@
+#82.	Perform element-wise addition, subtraction, and multiplication of two numpy arrays.
+import numpy as np
+a=np.array([1,2,3])
+b=np.array([3,4,5])
+c=np.add(a,b)
+d=np.subtract(a,b)
+e=np.multiply(a,b)
+print("Matrix 1:")
+print("\t",a)
+print("Matrix 2:")
+print("\t",b)
+print("Addition of two matrices:")
+print("\t",c)
+print("Subtraction of two matrices:")
+print("\t",d)
+print("Multiplication of two matrices:")
+print("\t",e)
